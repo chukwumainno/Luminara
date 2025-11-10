@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SoSoSo Admin Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>SoSoSo</h2>
+      <a href="#"><i>🏠</i> Dashboard</a>
+      <a href="#"><i>👥</i> Users</a>
+      <a href="#"><i>📁</i> Projects</a>
+      <a href="#"><i>📊</i> Reports</a>
+      <a href="#"><i>⚙️</i> Settings</a>
+      <a href="#"><i>🚪</i> Logout</a>
+    </div>
+
+    <!-- Main -->
+    <div class="main">
+      <!-- Header -->
+      <header>
+        <div class="logo">
+          <img src="https://via.placeholder.com/40x40" alt="Logo" />
+          <span>SoSoSo Company</span>
+        </div>
+        <div class="top-nav">
+          <div class="search-bar">
+            <input type="text" placeholder="Search..." />
+          </div>
+          <a href="#">Profile</a>
+          <a href="#">Notifications</a>
+        </div>
+      </header>
+
+      <!-- Content -->
+      <div class="content">
+        <!-- Welcome Card -->
+        <div class="card welcome-card">
+          <h1>Welcome Admin!</h1>
+          <p>
+            Manage users, projects, reports, and settings from this central hub.
+          </p>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="card stats users">
+          <div>
+            <h3>Total Users</h3>
+            <p>1,245</p>
+          </div>
+        </div>
+        <div class="card stats projects">
+          <div>
+            <h3>Projects</h3>
+            <p>57</p>
+          </div>
+        </div>
+        <div class="card stats revenue">
+          <div>
+            <h3>Revenue</h3>
+            <p>$12.3K</p>
+          </div>
+        </div>
+
+        <!-- User Profile -->
+        <div class="card user-profile">
+          <img src="https://via.placeholder.com/60" alt="User" />
+          <div class="user-profile-info">
+            <h3>John Doe</h3>
+            <p>Email: john@example.com</p>
+            <p>Role: Admin</p>
+            <button>Edit Profile</button>
+          </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="card activity">
+          <h3>Recent Activity</h3>
+          <ul>
+            <li>User Jane updated profile</li>
+            <li>Project "Apollo" was completed</li>
+            <li>New user Mike registered</li>
+            <li>Settings updated</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
